@@ -1,7 +1,7 @@
 <div align="center"><a href="https://hoplan.dev"><img src="https://raw.githubusercontent.com/Hxplan/Hxplan/main/img/banner.svg" width="100%" alt="HOPLAN - Étudiant BTS SIO" /></a></div>
 <div align="center"><img src="https://raw.githubusercontent.com/Hxplan/Hxplan/main/img/apropos.svg" width="100%" alt="À propos" /></div>
 <div align="center"><img src="https://raw.githubusercontent.com/Hxplan/Hxplan/main/img/stack.svg" width="100%" alt="Stack : C#, PHP, SQL, Python, HTML/CSS, JavaScript, C++, Rust" /></div>
-<div align="center"><a href="https://github.com/Hxplan/ReCarX"><img src="https://raw.githubusercontent.com/Hxplan/Hxplan/main/img/projet1.svg" width="49.6%" alt="ReCarX" /></a><a href="https://github.com/Hxplan/MINIPROJ-heritage"><img src="https://raw.githubusercontent.com/Hxplan/Hxplan/main/img/projet2.svg" width="49.6%" alt="MINIPROJ-heritage" /></a></div>
+<div align="center"><a href="https://github.com/Hxplan/ReCarX"><img src="https://raw.githubusercontent.com/Hxplan/Hxplan/main/img/projet1.svg" width="49.6%" alt="ReCarX" /></a><a href="https://github.com/Hxplan/"><img src="https://raw.githubusercontent.com/Hxplan/Hxplan/main/img/projet2.svg" width="49.6%" alt="MINIPROJ-heritage" /></a></div>
 <div align="center"><img src="https://raw.githubusercontent.com/Hxplan/Hxplan/main/img/stats.svg" width="100%" alt="Stats" /></div>
 <p align="center">
 <img src="https://img.shields.io/github/followers/Hxplan?style=for-the-badge&logo=github&color=30363d&labelColor=0d1117" />
